@@ -5,7 +5,7 @@ URL = "https://sabuj-bomber-xxz.vercel.app"
 TARGET_HOST = "sabuj-bomber-xxz.vercel.app"
 PHONE_NUMBER = "01834506151"
 ATTACK_ROUNDS = "100"
-COOLDOWN_SEC = 2
+COOLDOWN_SEC = 10
 
 BROWSER_ARGS = [
     "--no-sandbox",
@@ -153,7 +153,7 @@ def debug_page_state(page):
         print(f"DEBUG failed: {e}", flush=True)
 
 
-def hold_on_page(main_page, seconds=2):
+def hold_on_page(main_page, seconds=10):
     print(f"Holding on current page for {seconds}s cooldown...", flush=True)
     end_time = time.time() + seconds
     while time.time() < end_time:
