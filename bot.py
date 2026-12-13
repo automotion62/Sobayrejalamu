@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 
 URL = "https://sabuj-bomber-xxz.vercel.app"
 TARGET_HOST = "sabuj-bomber-xxz.vercel.app"
-PHONE_NUMBER = "01605592593"
+PHONE_NUMBER = "01834506151"
 ATTACK_ROUNDS = "100"
 COOLDOWN_SEC = 10
 
